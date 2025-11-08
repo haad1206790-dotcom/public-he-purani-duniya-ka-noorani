@@ -1,15 +1,12 @@
 {
-  "name": "whatsapp-chat-clone", 
+  "name": "whatsapp-chat-clone",
   "version": "1.0.0",
   "description": "A simplified chat application built with React and Tailwind CSS.",
   "main": "index.js",
-  
-"scripts": {
-  "start": "node server.js",
-  "build": "parcel build index.html --out-dir public"
-}
-
-  
+  "scripts": {
+    "start": "node server.js",
+    "build": "parcel build index.html --out-dir public"
+  },
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -19,10 +16,7 @@
     "postcss": "^8.4.31",
     "autoprefixer": "^10.4.16"
   },
-  
-  "devDependencies": {
-    
-  },
+  "devDependencies": {},
   "browserslist": {
     "production": [
       ">0.2%",
@@ -35,5 +29,4 @@
       "last 1 safari version"
     ]
   }
-
 }
