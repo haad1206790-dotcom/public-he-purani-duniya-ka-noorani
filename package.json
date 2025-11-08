@@ -4,12 +4,11 @@
   "description": "A simplified chat application built with React and Tailwind CSS.",
   "main": "index.js",
   
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
+"scripts": {
+  "start": "node server.js",
+  "build": "parcel build index.html --out-dir public"
+}
+
   
   "dependencies": {
     "react": "^18.2.0",
@@ -36,4 +35,5 @@
       "last 1 safari version"
     ]
   }
+
 }
